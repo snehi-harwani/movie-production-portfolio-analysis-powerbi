@@ -1,5 +1,9 @@
 # Movie Production Portfolio Analysis (Power BI)
 
+## Business Problem
+Film production companies often invest across multiple projects without a clear view of which formats or genres deliver the best returns. 
+This project models budget, revenue, and ROI across a 10-film portfolio to identify where capital should be allocated for maximum profitability.
+
 ## 📊 Project Overview
 This Power BI dashboard analyzes a movie production portfolio to understand budget, revenue, and profitability.
 
